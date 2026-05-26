@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "Oppenheimer",
+    "description": "The story of American scientist J. Robert Oppenheimer and his role in the development of the atomic bomb.",
+    "image": "https://image.tmdb.org/t/p/original/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
+    "rating": "95%"
+  },
+  {
+    "id": 2,
+    "title": "Dune: Part Two",
+    "description": "Paul Atreides unites with Chani and the Fremen while on a warpath of revenge against the conspirators who destroyed his family.",
+    "image": "https://image.tmdb.org/t/p/original/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
+    "rating": "94%"
+  },
+  {
+    "id": 3,
+    "title": "John Wick: Chapter 4",
+    "description": "John Wick uncovers a path to defeating The High Table. But before he can earn his freedom, Wick must face off against a new enemy.",
+    "image": "https://image.tmdb.org/t/p/original/7I6VUdPj6tQECNHdviJkUHD2u89.jpg",
+    "rating": "92%"
+  },
+  {
+    "id": 4,
+    "title": "Spider-Man: Across the Spider-Verse",
+    "description": "Miles Morales catapults across the Multiverse, where he encounters a team of Spider-People charged with protecting its very existence.",
+    "image": "https://image.tmdb.org/t/p/original/9xfDWXAUbFXQK585JvByT5pEAhe.jpg",
+    "rating": "96%"
+  },
+  {
+    "id": 5,
+    "title": "Avengers: Endgame",
+    "description": "After the devastating events of Infinity War, the universe is in ruins. The Avengers assemble once more in order to reverse Thanos' actions.",
+    "image": "https://image.tmdb.org/t/p/original/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+    "rating": "98%"
+  }
+]

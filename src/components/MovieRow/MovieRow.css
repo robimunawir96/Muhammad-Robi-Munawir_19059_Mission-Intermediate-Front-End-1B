@@ -1,0 +1,85 @@
+.movie-row-container {
+  margin-bottom: 2.5rem;
+}
+
+.movie-row-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.movie-row {
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none; /* Firefox */
+  scroll-behavior: smooth;
+  gap: 1rem;
+  padding: 1rem 0;
+  width: 100%;
+}
+
+.movie-row::-webkit-scrollbar {
+  display: none; /* Safari and Chrome */
+}
+
+.movie-row-item {
+  flex: 0 0 200px;
+  position: relative;
+}
+
+.row-nav-btn {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 40;
+  background: rgba(0, 0, 0, 0.5);
+  border: none;
+  color: white;
+  width: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.2s ease, background 0.2s ease;
+  height: calc(100% - 2rem);
+  margin: auto 0;
+  border-radius: 4px;
+}
+
+.movie-row-wrapper:hover .row-nav-btn {
+  opacity: 1;
+}
+
+.row-nav-btn:hover {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.row-nav-btn.left {
+  left: 0;
+}
+
+.row-nav-btn.right {
+  right: 0;
+}
+
+.row-nav-btn.hidden {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .movie-row-item {
+    flex: 0 0 150px;
+  }
+  
+  .row-nav-btn {
+    display: none; /* Hide arrows on mobile, let them swipe natively */
+  }
+}
+
+@media (max-width: 480px) {
+  .movie-row-item {
+    flex: 0 0 130px;
+  }
+}
