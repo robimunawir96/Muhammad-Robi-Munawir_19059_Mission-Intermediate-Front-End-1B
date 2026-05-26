@@ -4,7 +4,7 @@ import React from 'react';
 import Navbar from '../../components/Navbar/Navbar';
 import Hero from '../../components/Hero/Hero';
 import MovieRow from '../../components/MovieRow/MovieRow';
-import '../home.css';
+import './home.css';
 
 import MOVIE_DATA from '../../data/movies.json';
 import HERO_DATA from '../../data/heroes.json';
